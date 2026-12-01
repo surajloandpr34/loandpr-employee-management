@@ -1,4 +1,3 @@
-
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -20,7 +19,7 @@ import {
   UsersRound,
 } from "lucide-react";
 
-const API_URL = "http://127.0.0.1:8000";
+import { API_BASE_URL as API_URL } from "../config/api";
 
 function getStoredAuth() {
   const tokenKeys = ["access_token", "token", "authToken", "employeeToken"];

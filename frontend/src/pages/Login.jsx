@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   ArrowRight,
@@ -12,16 +11,7 @@ import {
 } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 
-// Works with:
-// VITE_API_BASE_URL=https://your-backend.onrender.com/api
-// Also supports a URL without /api.
-const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL ||
-  "http://127.0.0.1:8000/api"
-)
-  .trim()
-  .replace(/\/+$/, "")
-  .replace(/\/api$/, "");
+import { API_BASE_URL } from "../config/api";
 
 export default function Login() {
   const navigate = useNavigate();

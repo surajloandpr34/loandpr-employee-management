@@ -1,4 +1,3 @@
-
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -14,10 +13,7 @@ import {
   ListTodo,
 } from "lucide-react";
 
-const API_URL = (
-  import.meta.env.VITE_API_BASE_URL ||
-  "http://127.0.0.1:8000/api"
-).replace(/\/$/, "");
+import { API_URL } from "../config/api";
 
 const STATUSES = ["Pending", "In Progress", "Completed"];
 

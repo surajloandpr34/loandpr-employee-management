@@ -8,7 +8,7 @@ import {
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-const API_URL = "http://127.0.0.1:8000";
+import { API_BASE_URL as API_URL } from "../config/api";
 
 function getAuth() {
   const token =

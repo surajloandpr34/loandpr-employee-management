@@ -1,4 +1,3 @@
-
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -15,12 +14,7 @@ import {
   XCircle,
 } from "lucide-react";
 
-const API_URL = (
-  import.meta.env.VITE_API_BASE_URL ||
-  "http://127.0.0.1:8000/api"
-)
-  .replace(/\/$/, "")
-  .replace(/\/api$/, "");
+import { API_BASE_URL as API_URL } from "../config/api";
 
 const EMPTY_FORM = {
   from_date: "",

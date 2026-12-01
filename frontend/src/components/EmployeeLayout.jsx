@@ -1,4 +1,3 @@
-
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Bell,
@@ -22,12 +21,7 @@ import {
   useNavigate,
 } from "react-router-dom";
 
-const API_URL = (
-  import.meta.env.VITE_API_BASE_URL ||
-  "http://127.0.0.1:8000/api"
-)
-  .replace(/\/$/, "")
-  .replace(/\/api$/, "");
+import { API_BASE_URL as API_URL } from "../config/api";
 
 const menuItems = [
   { label: "Dashboard", path: "/employee-dashboard", icon: Home },

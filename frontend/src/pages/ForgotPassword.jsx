@@ -6,8 +6,7 @@ import {
   Mail,
 } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-
-const API_BASE_URL = "http://127.0.0.1:8000";
+import { API_BASE_URL } from "../config/api";
 
 function ForgotPassword() {
   const navigate = useNavigate();
@@ -61,7 +60,7 @@ function ForgotPassword() {
           "Password reset instructions have been generated."
       );
 
-      if (data.development_reset_token) {
+      if (import.meta.env.DEV && data.development_reset_token) {
         setDevelopmentToken(
           data.development_reset_token
         );

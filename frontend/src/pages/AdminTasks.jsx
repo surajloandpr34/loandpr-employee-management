@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
-const API_URL = "http://127.0.0.1:8000";
+import { API_BASE_URL as API_URL } from "../config/api";
 
 function getStoredAuth() {
   const localToken = localStorage.getItem("access_token");
